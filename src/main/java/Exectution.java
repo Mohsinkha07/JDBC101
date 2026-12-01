@@ -8,7 +8,7 @@ public class Exectution {
 
     public static void main(String[] args) {
 
-        obj.update();
+        obj.setEmploye();
 
     }
 }

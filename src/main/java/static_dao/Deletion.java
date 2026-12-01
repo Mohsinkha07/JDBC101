@@ -1,17 +1,15 @@
-package dao;
+package static_dao;
 
 import config.DatabaseConfig;
 
 import java.sql.SQLException;
 import java.sql.Statement;
 
-public class Updation {
-
-    public void update(){
+public class Deletion {
+    public void delete(){
 
         String query = """
-                Update employe
-                set salary = 9000
+                delete from employe
                 where id = 101
                 """;
         Statement statement = DatabaseConfig.getInstance();
@@ -19,10 +17,10 @@ public class Updation {
         try{
             int row = statement.executeUpdate(query);
             if(row>0){
-                System.out.println("Update Successfull");
+                System.out.println("delete Successfull");
             }
             else{
-                System.out.println("update failed ");
+                System.out.println("delete failed ");
             }
         } catch (SQLException e) {
             throw new RuntimeException(e);

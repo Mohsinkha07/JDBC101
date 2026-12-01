@@ -1,4 +1,4 @@
-package dao;
+package static_dao;
 
 import config.DatabaseConfig;
 
