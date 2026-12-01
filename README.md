@@ -1,1 +1,1 @@
-Builed to fully understant JDBC concepts.
+Build to fully understant JDBC concepts.
